@@ -116,8 +116,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -136,8 +139,11 @@
       "server_port": 2087,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -156,8 +162,11 @@
       "server_port": 2053,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -176,8 +185,11 @@
       "server_port": 2053,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -196,8 +208,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -216,8 +231,11 @@
       "server_port": 2083,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -236,8 +254,11 @@
       "server_port": 8443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -256,8 +277,11 @@
       "server_port": 8443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -276,8 +300,11 @@
       "server_port": 2083,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -296,8 +323,11 @@
       "server_port": 8443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -316,8 +346,11 @@
       "server_port": 2087,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -336,8 +369,11 @@
       "server_port": 8443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -356,8 +392,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -376,8 +415,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -396,8 +438,11 @@
       "server_port": 2083,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -416,8 +461,11 @@
       "server_port": 2096,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -436,8 +484,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -456,8 +507,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -476,8 +530,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -496,8 +553,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -516,8 +576,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -536,8 +599,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -556,8 +622,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -576,8 +645,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -596,8 +668,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -616,8 +691,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -636,8 +714,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -656,8 +737,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -676,8 +760,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -696,8 +783,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -716,8 +806,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -736,8 +829,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -756,8 +852,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -776,8 +875,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -796,8 +898,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -816,8 +921,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -836,8 +944,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -856,8 +967,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -876,8 +990,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -896,8 +1013,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -916,8 +1036,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -936,8 +1059,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -956,8 +1082,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -976,8 +1105,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -996,8 +1128,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1016,8 +1151,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1036,8 +1174,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1056,8 +1197,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1076,8 +1220,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1096,8 +1243,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1116,8 +1266,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1136,8 +1289,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1156,8 +1312,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1176,8 +1335,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1196,8 +1358,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
@@ -1216,8 +1381,11 @@
       "server_port": 443,
       "uuid": "e2ad0dc9-20a9-4c63-89b0-e54f0b7c1493",
       "transport": {
-        "type": "grpc",
-        "service_name": "/proxyip=159.60.146.81"
+        "path": "/proxyip=159.60.146.81",
+        "type": "ws",
+        "headers": {
+          "Host": "pnl.agfscxfgascxfg.dpdns.org"
+        }
       },
       "tls": {
         "enabled": true,
